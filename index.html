@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciador de Nomes</title>
+  <link rel="stylesheet" href="style.css"> <!-- Opcional para CSS -->
+</head>
+<body>
+  <h1>Gerenciador de Nomes</h1>
+
+  <h3>Adicionar Nome</h3>
+  <input type="text" id="nomeInput" placeholder="Digite um nome">
+  <button onclick="adicionarNome()">Adicionar</button>
+
+  <h3>Listar Todos os Nomes</h3>
+  <button onclick="listarNomes()">Listar Nomes</button>
+  <ul id="listaNomes"></ul>
+
+  <h3>Buscar Nome</h3>
+  <input type="text" id="buscaInput" placeholder="Digite o nome para buscar">
+  <button onclick="buscarNome()">Buscar</button>
+  <p id="resultadoBusca"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
